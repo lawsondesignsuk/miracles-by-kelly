@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Miracles by Kelly | Luxury Aesthetics & Beauty</title>
+    <meta
+      name="description"
+      content="Miracles by Kelly offers refined skin, beauty and aesthetic treatments in a calm, luxurious environment."
+    />
+    <meta property="og:title" content="Miracles by Kelly | Luxury Aesthetics & Beauty" />
+    <meta
+      property="og:description"
+      content="Luxury beauty and aesthetics treatments tailored to your individual needs, designed for confidence, glow and natural beauty."
+    />
+    <meta property="og:type" content="website" />
+    <!-- TODO: add a real social preview image (1200x630) and update this path -->
+    <meta property="og:image" content="images/social-preview.jpg" />
+    <!-- TODO: add a favicon.ico (or favicon.png) to the site root -->
+    <link rel="icon" href="favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Petit+Formal+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="brand" href="#top">Miracles <span class="brand-script">by Kelly</span></a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#treatments">Treatments</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#book" class="nav-cta">Book now</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <a href="#about">About</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#book">Book now</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-lights" aria-hidden="true"></div>
+        <div class="container hero-shell">
+          <div class="hero-copy">
+            <p class="eyebrow">Luxury skincare clinic • Ashtead</p>
+            <h1>Miracles by Kelly transforms your skin with personalised treatments.</h1>
+            <p class="lead">
+              Our Ashtead face clinic specialises in facials, chemical peels and advanced skincare therapies, all tailored to your individual needs.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#book">Book a consultation</a>
+              <a class="button ghost" href="#treatments">View treatments</a>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about" aria-label="Scroll to learn more">
+          <span></span>
+        </a>
+      </section>
+
+      <section class="section mission-section" id="about">
+        <div class="mission-grid">
+          <div class="mission-image reveal" aria-hidden="true">
+            <div class="mission-overlay" aria-hidden="true">
+              <span>WELCOME</span>
+            </div>
+          </div>
+
+          <div class="mission-copy">
+            <div class="mission-copy-inner reveal">
+              <p class="eyebrow">Your confidence is our priority</p>
+              <h2>Providing you with skill, artistry and safety.</h2>
+              <p class="mission-text">
+                Every treatment is approached with a deep understanding of your features, your goals and your future skin health. The result is a calm, considered experience with beautifully natural outcomes.
+              </p>
+              <p class="mission-text">
+                We create treatment plans that feel premium without being overdone. Your experience is designed to be composed, reassuring and tailored to the long-term health of your skin.
+              </p>
+              <a class="button secondary mission-button" href="#book">More about us</a>
+
+              <!-- TODO: swap in real figures once confirmed — kept qualitative for now -->
+              <dl class="mission-stats">
+                <div>
+                  <dt>Qualified &amp; insured</dt>
+                  <dd>Fully trained aesthetic practitioners</dd>
+                </div>
+                <div>
+                  <dt>One-to-one care</dt>
+                  <dd>Every plan built around your skin</dd>
+                </div>
+                <div>
+                  <dt>Boutique setting</dt>
+                  <dd>A calm, private clinic in Ashtead</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section space-section" id="salon">
+        <div class="space-visual reveal">
+          <img
+            src="images/shopfront.webp"
+            alt="Miracles by Kelly shopfront exterior on Barnett Wood Lane, Ashtead, glowing warmly at dusk"
+            loading="lazy"
+          />
+          <div class="space-card">
+            <p class="eyebrow">Step inside</p>
+            <h2>A calm, boutique setting in the heart of Ashtead.</h2>
+            <p class="mission-text">
+              Nestled on Barnett Wood Lane, our clinic is designed to feel private, warm and unmistakably premium — the perfect place to slow down and be looked after.
+            </p>
+            <a class="button secondary" href="https://www.google.com/maps/dir/?api=1&destination=51.3136745,-0.3099322" target="_blank" rel="noreferrer">Get directions</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section treatments-section" id="treatments">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Featured treatments</p>
+            <h2>Signature treatments designed for graceful, natural results.</h2>
+          </div>
+
+          <div class="treatment-filters reveal" role="tablist" aria-label="Filter treatments by category">
+            <button class="filter-pill active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-pill" data-filter="face" role="tab" aria-selected="false">Facials &amp; peels</button>
+            <button class="filter-pill" data-filter="injectables" role="tab" aria-selected="false">Injectables</button>
+            <button class="filter-pill" data-filter="advanced" role="tab" aria-selected="false">Advanced therapies</button>
+          </div>
+
+          <div class="treatment-grid reveal">
+            <article class="treatment-card" data-category="face">
+              <div class="treatment-media">
+                <img src="images/skin-rejuvenation.jpg" alt="Skin Rejuvenation treatment" loading="lazy" />
+              </div>
+              <div class="treatment-body">
+                <h3>Skin Rejuvenation</h3>
+                <p>Restore radiance and even tone with a treatment built around your skin's needs.</p>
+              </div>
+            </article>
+
+            <article class="treatment-card" data-category="face">
+              <div class="treatment-media">
+                <img src="images/chemical-peels.avif" alt="Chemical Peel treatment" loading="lazy" />
+              </div>
+              <div class="treatment-body">
+                <h3>Chemical Peels</h3>
+                <p>Refine texture and clarity with peels tailored to your skin's sensitivity and goals.</p>
+              </div>
+            </article>
+
+            <article class="treatment-card" data-category="injectables">
+              <div class="treatment-media">
+                <img src="images/botox.jpg" alt="Botox treatment" loading="lazy" />
+              </div>
+              <div class="treatment-body">
+                <h3>Botox</h3>
+                <p>Soften fine lines with a light, natural touch — never overdone.</p>
+              </div>
+            </article>
+
+            <article class="treatment-card" data-category="injectables">
+              <div class="treatment-media">
+                <img src="images/lip-filler.png" alt="Dermal Fillers treatment" loading="lazy" />
+              </div>
+              <div class="treatment-body">
+                <h3>Fillers</h3>
+                <p>Restore volume and balance features with careful, considered artistry.</p>
+              </div>
+            </article>
+
+            <article class="treatment-card" data-category="injectables">
+              <div class="treatment-media">
+                <img src="images/thread lifts.jpg" alt="Thread Lift treatment" loading="lazy" />
+              </div>
+              <div class="treatment-body">
+                <h3>Thread Lifts</h3>
+                <p>A gentle, non-surgical lift for a firmer, more sculpted look.</p>
+              </div>
+            </article>
+
+            <article class="treatment-card" data-category="advanced">
+              <div class="treatment-media">
+                <img src="images/laser-hair-removal.jpg" alt="Laser Hair Removal treatment" loading="lazy" />
+              </div>
+              <div class="treatment-body">
+                <h3>Laser Hair Removal</h3>
+                <p>Long-lasting smoothness with a comfortable, precise laser treatment.</p>
+              </div>
+            </article>
+
+            <article class="treatment-card" data-category="advanced">
+              <div class="treatment-media">
+                <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="PRP Therapy treatment" loading="lazy" />
+              </div>
+              <div class="treatment-body">
+                <h3>PRP Therapy</h3>
+                <p>Harness your body's own healing response for renewed, healthy skin.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="treatment-actions">
+            <a class="button secondary" href="https://facesconsent.com/clinics/miracles-by-kelly-7b01956df780">Book a consultation</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonial-section" id="reviews">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Patient testimonials</p>
+            <h2>Trusted by clients who value expert care and a premium experience.</h2>
+          </div>
+
+          <div class="testimonial-carousel reveal" data-active-index="0">
+            <div class="testimonial-track">
+              <blockquote class="testimonial-slide active">
+                <p>“I recently had Botox in three areas at Miracles by Kelly and couldn't be more thrilled with the results. Kelly's expertise and warm demeanour made it comfortable and enjoyable — I left feeling refreshed and confident. Highly recommend!”</p>
+                <footer>
+                  <span class="quote-author">Verified client</span>
+                  <span class="quote-stars" aria-label="5 out of 5 stars">★★★★★</span>
+                </footer>
+              </blockquote>
+              <blockquote class="testimonial-slide">
+                <p>“From the moment I walked in, the whole space felt calm and welcoming. My skin consultation was thorough and never rushed, and my results speak for themselves. This is now my go-to clinic.”</p>
+                <footer>
+                  <span class="quote-author">Verified client</span>
+                  <span class="quote-stars" aria-label="5 out of 5 stars">★★★★★</span>
+                </footer>
+              </blockquote>
+              <blockquote class="testimonial-slide">
+                <p>“Kelly took real time to understand what I wanted rather than pushing extra treatments. The results were subtle and natural, exactly what I'd hoped for. I've already booked my next appointment.”</p>
+                <footer>
+                  <span class="quote-author">Verified client</span>
+                  <span class="quote-stars" aria-label="5 out of 5 stars">★★★★★</span>
+                </footer>
+              </blockquote>
+            </div>
+            <div class="testimonial-controls">
+              <button class="carousel-arrow prev" aria-label="Previous testimonial">‹</button>
+              <div class="testimonial-dots">
+                <button class="active" aria-label="Show testimonial 1"></button>
+                <button aria-label="Show testimonial 2"></button>
+                <button aria-label="Show testimonial 3"></button>
+              </div>
+              <button class="carousel-arrow next" aria-label="Next testimonial">›</button>
+            </div>
+          </div>
+
+          <div class="testimonial-actions reveal">
+            <!-- TODO: point this at your Google Business Profile reviews link once you have it -->
+            <a class="button secondary" href="https://www.google.com/search?q=Miracles+by+Kelly+Ashtead+reviews" target="_blank" rel="noreferrer">Read more reviews</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta-section" id="book">
+        <div class="cta-lights" aria-hidden="true"></div>
+        <div class="container cta-inner reveal">
+          <p class="eyebrow">Begin your journey</p>
+          <h2>Let's create a treatment plan that feels calm, confident and entirely yours.</h2>
+          <p class="lead cta-lead">
+            Book a free, no-obligation consultation and Kelly will talk you through the right treatment plan for your skin.
+          </p>
+          <div class="cta-actions">
+            <a class="button primary" href="https://facesconsent.com/clinics/miracles-by-kelly-7b01956df780">Book a consultation</a>
+            <a class="button ghost" href="tel:+447000000000">Call 01372 810 003</a>
+            <a class="button ghost" href="mailto:hello@miraclesbykelly.co.uk">Email us</a>
+          </div>
+          <ul class="cta-trust">
+            <li>Free initial consultation</li>
+            <li>Qualified &amp; insured practitioners</li>
+            <li>Flexible weekday &amp; weekend appointments</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <div class="footer-about">
+          <a class="brand footer-brand" href="#top">Miracles <span class="brand-script">by Kelly</span></a>
+          <p>Luxury beauty and aesthetics salon for face, skin and body treatments.</p>
+          <p><a href="mailto:hello@miraclesbykelly.co.uk">hello@miraclesbykelly.co.uk</a></p>
+        </div>
+        <div class="footer-visit">
+          <h3>Visit</h3>
+          <p>226 Barnett Wood Ln, Ashtead KT21 2DB</p>
+          <p><a href="tel:01372810003">01372 810 003</a></p>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=51.3136745,-0.3099322" target="_blank" rel="noreferrer">Get directions</a>
+        </div>
+        <div class="footer-hours">
+          <h3>Opening hours</h3>
+          <ul>
+            <li>Monday — 9 am–7 pm</li>
+            <li>Tuesday — 9 am–7 pm</li>
+            <li>Wednesday — 9 am–7 pm</li>
+            <li>Thursday — 9 am–9 pm</li>
+            <li>Friday — 9 am–9 pm</li>
+            <li>Saturday — 9 am–8 pm</li>
+            <li>Sunday — 11 am–5 pm</li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h3>Site</h3>
+          <nav aria-label="Footer navigation">
+            <a href="#top">Home</a>
+            <a href="#about">About</a>
+            <a href="#treatments">Treatments</a>
+            <a href="#book">Book now</a>
+          </nav>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="year"></span> Miracles by Kelly. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <a class="float-book" href="#book" aria-label="Book a consultation">
+      <span>Book now</span>
+    </a>
+
+    <script>
+      const siteHeader = document.querySelector('.site-header');
+      const toggleHeaderState = () => {
+        siteHeader.classList.toggle('scrolled', window.scrollY > 40);
+      };
+      toggleHeaderState();
+      window.addEventListener('scroll', toggleHeaderState, { passive: true });
+
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuToggle = document.querySelector('.menu-toggle');
+
+      function setMenuOpen(open) {
+        mobileMenu.classList.toggle('open', open);
+        menuToggle.classList.toggle('open', open);
+        mobileMenu.setAttribute('aria-hidden', String(!open));
+        menuToggle.setAttribute('aria-expanded', String(open));
+        menuToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        document.body.classList.toggle('menu-open', open);
+      }
+
+      menuToggle.addEventListener('click', () => {
+        setMenuOpen(!mobileMenu.classList.contains('open'));
+      });
+      document.querySelectorAll('.mobile-menu a').forEach((link) => {
+        link.addEventListener('click', () => setMenuOpen(false));
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && mobileMenu.classList.contains('open')) {
+          setMenuOpen(false);
+        }
+      });
+
+      // Scroll-reveal animations
+      const revealTargets = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && revealTargets.length) {
+        const revealObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                revealObserver.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.15, rootMargin: '0px 0px -60px 0px' }
+        );
+        revealTargets.forEach((target) => revealObserver.observe(target));
+      } else {
+        revealTargets.forEach((target) => target.classList.add('is-visible'));
+      }
+
+      // Treatment filters
+      const filterPills = document.querySelectorAll('.filter-pill');
+      const treatmentCards = document.querySelectorAll('.treatment-card');
+      filterPills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          filterPills.forEach((p) => {
+            p.classList.remove('active');
+            p.setAttribute('aria-selected', 'false');
+          });
+          pill.classList.add('active');
+          pill.setAttribute('aria-selected', 'true');
+
+          const filter = pill.dataset.filter;
+          treatmentCards.forEach((card) => {
+            const match = filter === 'all' || card.dataset.category === filter;
+            card.classList.toggle('hidden', !match);
+          });
+        });
+      });
+
+      // Testimonial carousel
+      const testimonialCarousel = document.querySelector('.testimonial-carousel');
+      if (testimonialCarousel) {
+        const slides = Array.from(testimonialCarousel.querySelectorAll('.testimonial-slide'));
+        const dots = Array.from(testimonialCarousel.querySelectorAll('.testimonial-dots button'));
+        const prevBtn = testimonialCarousel.querySelector('.carousel-arrow.prev');
+        const nextBtn = testimonialCarousel.querySelector('.carousel-arrow.next');
+        let index = 0;
+        let autoTimer;
+
+        function showSlide(newIndex) {
+          index = (newIndex + slides.length) % slides.length;
+          slides.forEach((slide, i) => slide.classList.toggle('active', i === index));
+          dots.forEach((dot, i) => dot.classList.toggle('active', i === index));
+        }
+
+        function startAuto() {
+          stopAuto();
+          autoTimer = setInterval(() => showSlide(index + 1), 6000);
+        }
+        function stopAuto() {
+          if (autoTimer) clearInterval(autoTimer);
+        }
+
+        prevBtn.addEventListener('click', () => { showSlide(index - 1); startAuto(); });
+        nextBtn.addEventListener('click', () => { showSlide(index + 1); startAuto(); });
+        dots.forEach((dot, i) => dot.addEventListener('click', () => { showSlide(i); startAuto(); }));
+        testimonialCarousel.addEventListener('mouseenter', stopAuto);
+        testimonialCarousel.addEventListener('mouseleave', startAuto);
+
+        // swipe support
+        let startX = 0;
+        testimonialCarousel.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; }, { passive: true });
+        testimonialCarousel.addEventListener('touchend', (e) => {
+          const diff = e.changedTouches[0].clientX - startX;
+          if (Math.abs(diff) > 40) {
+            showSlide(diff < 0 ? index + 1 : index - 1);
+            startAuto();
+          }
+        });
+
+        startAuto();
+      }
+
+      // Floating "Book now" button visibility
+      const floatBook = document.querySelector('.float-book');
+      const heroEl = document.querySelector('.hero');
+      if (floatBook && heroEl) {
+        const floatObserver = new IntersectionObserver(
+          ([entry]) => floatBook.classList.toggle('visible', !entry.isIntersecting),
+          { threshold: 0 }
+        );
+        floatObserver.observe(heroEl);
+      }
+
+      // Footer year
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
